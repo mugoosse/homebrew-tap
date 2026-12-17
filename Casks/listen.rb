@@ -1,5 +1,5 @@
 cask "listen" do
-  version "0.64.4"
+  version "0.64.5"
   # Pinned, not :no_check. The download URL carries the version, so the file it
   # points at is immutable and its hash is knowable. :no_check would tell
   # Homebrew to install whatever bytes arrive at that URL.
@@ -17,7 +17,7 @@ cask "listen" do
   # nothing in a release implies either of them, so a generator would quietly
   # flatten both. Bumping by hand is the fallback when a run fails, and then
   # these are still the only two lines that change.
-  sha256 "42f108b86a6377ec97192f2055464cf7415f517a02458b6b1b2ade8b66b5824c"
+  sha256 "ca045eb909d8dfef7e9fd990af3a8c4bf1a22c7bc64cb2a68a34a85f4e3a7c99"
 
   # R2, not the GitHub release, because the repository is going private and
   # this URL is one of the things that would take with it. Same bytes: the
